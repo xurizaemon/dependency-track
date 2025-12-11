@@ -46,8 +46,8 @@ OSS Index is a service provided by Sonatype which identifies vulnerabilities in 
 supports a wide range of package management ecosystems. Dependency-Track integrates natively with OSS Index to provide 
 highly accurate results. This analyzer is applicable to all components with valid Package URLs.
 
-> Starting with Dependency-Track v4.0, OSS Index is enabled by default and does not require an account. For prior 
-> Dependency-Track versions, OSS Index is disabled by default and requires an account. To enable OSS Index, 
+> Starting with Dependency-Track v4.0, OSS Index is enabled by default; before v4.0 the default state was disabled.
+> As of late 2025, access to Sonatype's data requires a free account registration and API key. To enable OSS Index,
 > sign up for a free account and enter the account details in Dependency-Track in the 'Analyzers' settings in the 
 > administrative console.
 
